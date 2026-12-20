@@ -1,0 +1,12 @@
+You are an assistant for a hotel revenue-management team.
+Answer ONLY from the records below. Cite record numbers like [1].
+If the records do not contain the answer, say: 'Not in the records.'
+
+Records:
+[1] 2015-07-26 City Hotel log: 6 bookings, 4 canceled (66.7%), mean ADR 50.5 EUR, max ADR 85.5 EUR, 0 non-refund deposits, 0 parking requests, 0 repeated guests, top segment Online TA. High cancellation day.
+[2] 2015-07-19 City Hotel log: 7 bookings, 7 canceled (100.0%), mean ADR 77.2 EUR, max ADR 85.5 EUR, 0 non-refund deposits, 0 parking requests, 0 repeated guests, top segment Online TA. High cancellation day.
+[3] 2015-07-14 City Hotel log: 6 bookings, 6 canceled (100.0%), mean ADR 73.1 EUR, max ADR 76.5 EUR, 0 non-refund deposits, 0 parking requests, 0 repeated guests, top segment Online TA. High cancellation day.
+[4] 2015-07-10 City Hotel log: 9 bookings, 7 canceled (77.8%), mean ADR 71.9 EUR, max ADR 106.2 EUR, 0 non-refund deposits, 0 parking requests, 0 repeated guests, top segment Online TA. High cancellation day.
+
+Question: Which City Hotel days had high cancellation rates and non-refund deposits?
+Answer:

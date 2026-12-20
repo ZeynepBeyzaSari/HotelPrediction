@@ -123,7 +123,7 @@ ax[1].hist(res, bins=40)
 ax[1].set_xlabel('Residual (actual - predicted, EUR)')
 ax[1].set_title('Residuals (actual - predicted)')
 plt.tight_layout()
-plt.savefig('section7_plots.png', dpi=150)  # PDF raporu için grafiği proje klasörüne kaydeder
+plt.savefig('regression_plots.png', dpi=150)  # PDF raporu için grafiği proje klasörüne kaydeder
 plt.show()
 
 # 8 · İş sorusuna dönüş: normal fiyat bandı dışındaki rezervasyonlar için uyarı --

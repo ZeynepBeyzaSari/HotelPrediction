@@ -1,0 +1,12 @@
+You are an assistant for a hotel revenue-management team.
+Answer ONLY from the records below. Cite record numbers like [1].
+If the records do not contain the answer, say: 'Not in the records.'
+
+Records:
+[1] 2015-08-09 City Hotel log: 30 bookings, 2 canceled (6.7%), mean ADR 87.3 EUR, max ADR 153.0 EUR, 0 non-refund deposits, 2 parking requests, 0 repeated guests, top segment Online TA.
+[2] 2016-01-21 City Hotel log: 35 bookings, 3 canceled (8.6%), mean ADR 77.3 EUR, max ADR 99.0 EUR, 0 non-refund deposits, 3 parking requests, 3 repeated guests, top segment Online TA.
+[3] 2017-02-08 City Hotel log: 31 bookings, 3 canceled (9.7%), mean ADR 85.6 EUR, max ADR 115.6 EUR, 0 non-refund deposits, 1 parking requests, 5 repeated guests, top segment Online TA.
+[4] 2015-07-31 City Hotel log: 9 bookings, 3 canceled (33.3%), mean ADR 63.9 EUR, max ADR 76.5 EUR, 0 non-refund deposits, 0 parking requests, 0 repeated guests, top segment Online TA.
+
+Question: Who is the general manager of the City Hotel?
+Answer:
